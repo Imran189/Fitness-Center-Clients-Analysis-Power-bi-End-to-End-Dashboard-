@@ -59,7 +59,7 @@ The **Power BI Fitness Dashboard** eliminates the need for manual data aggregati
 ## 📥 How to Use  
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/your-username/Fitness-Dashboard-PowerBI.git
+   git clone https://github.com/Imran189/Fitness-Center-Clients-Analysis-Power-bi-End-to-End-Dashboard.git
    ```  
 2. Open the `.pbix` file in **Power BI Desktop**.  
 3. Refresh the data source (if applicable).  
